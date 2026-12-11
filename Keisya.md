@@ -1,5 +1,5 @@
 - **Nama lengkap: Keisya Nisrina**
 - **NIM: 123260084**
-- **Kelas:IF-H**
+- **Kelas: IF-H**
 - **Nama Kelompok: Terranova** 
 - **Hobi: Membaca Novel** 
