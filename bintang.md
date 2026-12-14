@@ -5,7 +5,7 @@
 - **NIM:** 123260090
 - **Kelas:** IF-B
 - **Nama Kelompok:** Terranova-2026
-- **Hobi:** apapun asal sama kamu
+- **Hobi:** ga punya hobi
 
 ---
 
